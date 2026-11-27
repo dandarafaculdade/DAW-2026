@@ -1,7 +1,7 @@
-import type { Category } from "../../data/categories";
+import type { Category } from "../../date/categories";
 type NavProps = {
   categories: Category[];
-  activeCategory: string | undefined;
+  activeCategory: string;
   onselectCategory: (alias: string) => void;
 };
 export function Nav({ categories, activeCategory, onselectCategory }: NavProps) {

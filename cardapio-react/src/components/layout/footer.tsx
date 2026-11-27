@@ -6,5 +6,6 @@ export function Footer() {
             <p>Rua Mato Grosso, 200 - Pato Branco - PR</p>
         </div>
     </footer>
-    );
+    )
+
 }
